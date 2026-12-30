@@ -2,7 +2,7 @@
 
 Public research snapshot dated 30 December 2026, studying the positive unit shift `φ(n) | n + 1`.
 
-**Status:** Preliminary AI-assisted mathematical research. Neither Wall I nor Wall II is resolved; the proposed analytic counting result has written proofs and independent AI audits, but has not been independently peer reviewed or end-to-end formally verified.
+**Scope and status:** This repository makes only partial progress on the special case `a = 1` of Erdős Problem #828. It does not solve the `a = 1` case or the general problem `φ(n) | n + a`. This is preliminary AI-assisted mathematical research. Neither Wall I nor Wall II is resolved; the proposed analytic counting result has written proofs and independent AI audits, but has not been independently peer reviewed or end-to-end formally verified.
 
 ## Main documents
 
