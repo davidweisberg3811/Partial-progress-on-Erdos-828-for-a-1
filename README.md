@@ -1,4 +1,4 @@
-# Erdős Problem #828 — Unit Shift Research
+# Partial Progress on Erdős Problem #828 (a = 1)
 
 Public research snapshot dated 30 December 2026, studying the positive unit shift `φ(n) | n + 1`.
 
